@@ -64,6 +64,170 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ascend is a company surfaced as a portfolio company of index-ventures and added to the API Evangelist network as a stub for enrichment. Sector: fintech. This profile is a lead awaiting the enrichment pipeline.
+Ascend is a financial operations platform built for the insurance industry, offering AI-powered accounting automation, payments, and premium financing in a single vertically integrated solution. Its REST API (v1) lets insurance agencies, wholesalers, MGAs, and carriers automate billing and invoicing, premium financing and installment plans, cash application, carrier payables, and direct bill workflows — managing insureds, programs, billables, invoices, loans, payouts, refunds, and one-time payments programmatically, secured with bearer tokens and HMAC-signed webhooks for invoice, payout, and refund events. Trusted by over 4,000 insurance businesses, including over half of the 50 largest brokers.
 
-Source: portfolio company of [index-ventures](https://github.com/api-evangelist/index-ventures) — https://useascend.com/
+**Areas:** Company · Fintech · Insurance · Insurtech · Payments · Premium Financing · Billing · Invoicing · Embedded Finance · REST API · Webhook
+
+## Ascend on APIs.io
+
+Everything profiled for Ascend is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ascend/](https://apis.io/providers/ascend/)** — or go straight to one of the APIs or properties below.
+
+### APIs (23)
+
+- [Ascend Accounts API](https://apis.io/apis/ascend/ascend-accounts-api/) — The Accounts API from Ascend — 2 operation(s) for accounts.
+- [Ascend Attachments API](https://apis.io/apis/ascend/ascend-attachments-api/) — Represents a file that is associated with a program.
+- [Ascend Billables API](https://apis.io/apis/ascend/ascend-billables-api/) — Represents an insurance quote or endorsement to be billed to the insured.
+- [Ascend CancelationReturns API](https://apis.io/apis/ascend/ascend-cancelationreturns-api/) — Represents the cancelation of an insurance quote
+- [Ascend Carriers API](https://apis.io/apis/ascend/ascend-carriers-api/) — Represents the carriers Ascend supports for quote creation.
+- [Ascend Contacts API](https://apis.io/apis/ascend/ascend-contacts-api/) — Represents the contacts that may be associated with an Insured account.
+- [Ascend CoverageTypes API](https://apis.io/apis/ascend/ascend-coveragetypes-api/) — Represents the coverage types Ascend supports for quote creation.
+- [Ascend FinanceEstimate API](https://apis.io/apis/ascend/ascend-financeestimate-api/) — Estimated financing terms.
+- [Ascend Installments API](https://apis.io/apis/ascend/ascend-installments-api/) — An single installment on a installment plan
+- [Ascend Insureds API](https://apis.io/apis/ascend/ascend-insureds-api/) — Represents the person or business entity that is purchasing the collection of insurance quotes.
+- [Ascend Invoices API](https://apis.io/apis/ascend/ascend-invoices-api/) — Represents records of a transaction between the insured and Ascend.
+- [Ascend Loans API](https://apis.io/apis/ascend/ascend-loans-api/) — Loan details for a financed program
+- [Ascend Organization Account Users API](https://apis.io/apis/ascend/ascend-organization-account-users-api/) — The Organization Account Users API from Ascend — 2 operation(s) for organization account users.
+- [Ascend PaymentProposals API](https://apis.io/apis/ascend/ascend-paymentproposals-api/) — The PaymentProposals API from Ascend — 1 operation(s) for paymentproposals.
+- [Ascend Payouts API](https://apis.io/apis/ascend/ascend-payouts-api/) — Money transfers between accounts triggered after an insured pays a quote.
+- [Ascend PremiumReducingEndorsements (Beta) API](https://apis.io/apis/ascend/ascend-premiumreducingendorsements-beta-api/) — Represents a premium reducing endorsement for an insurance quote.
+- [Ascend Programs API](https://apis.io/apis/ascend/ascend-programs-api/) — A collection of insurance quotes pooled to produce 1 checkout link.
+- [Ascend Refunds API](https://apis.io/apis/ascend/ascend-refunds-api/) — A collection of refunds to the insured.
+- [Ascend Returns API](https://apis.io/apis/ascend/ascend-returns-api/) — A collection of returns on one time payments or installment plans.
+- [Ascend Users API](https://apis.io/apis/ascend/ascend-users-api/) — Represent users that manage programs. They can be analysts, producers, support & admins.
+- [Ascend Wholesalers API](https://apis.io/apis/ascend/ascend-wholesalers-api/) — The Wholesalers API from Ascend — 1 operation(s) for wholesalers.
+- [Ascend Installment Plans API](https://apis.io/apis/ascend/ascend-installment-plans-api/) — A payment plan broken down over a seriies of regular installments
+- [Ascend One-Time Payments API](https://apis.io/apis/ascend/ascend-one-time-payments-api/) — Represents records of a transaction between an insured and an agency or MGA.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Ascend Webhooks](https://apis.io/asyncapis/ascend/ascend-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [ascend](https://apis.io/servers/ascend/ascend/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Ascend Agentic Access](https://apis.io/agentic-access/ascend/ascend-agentic-access/)
+
+#### Collections (23)
+
+Postman and Open Collection request collections.
+
+- [Ascend API V1 Accounts API](https://apis.io/collections/ascend/open-ascend-accounts-api/)
+- [Ascend API V1 Accounts Attachments API](https://apis.io/collections/ascend/open-ascend-attachments-api/)
+- [Ascend API V1 Accounts Billables API](https://apis.io/collections/ascend/open-ascend-billables-api/)
+- [Ascend API V1 Accounts CancelationReturns API](https://apis.io/collections/ascend/open-ascend-cancelationreturns-api/)
+- [Ascend API V1 Accounts Carriers API](https://apis.io/collections/ascend/open-ascend-carriers-api/)
+- [Ascend API V1 Accounts Contacts API](https://apis.io/collections/ascend/open-ascend-contacts-api/)
+- [Ascend API V1 Accounts CoverageTypes API](https://apis.io/collections/ascend/open-ascend-coveragetypes-api/)
+- [Ascend API V1 Accounts FinanceEstimate API](https://apis.io/collections/ascend/open-ascend-financeestimate-api/)
+- [Ascend API V1 Accounts InstallmentPlans API](https://apis.io/collections/ascend/open-ascend-installmentplans-api/)
+- [Ascend API V1 Accounts Installments API](https://apis.io/collections/ascend/open-ascend-installments-api/)
+- [Ascend API V1 Accounts Insureds API](https://apis.io/collections/ascend/open-ascend-insureds-api/)
+- [Ascend API V1 Accounts Invoices API](https://apis.io/collections/ascend/open-ascend-invoices-api/)
+- [Ascend API V1 Accounts Loans API](https://apis.io/collections/ascend/open-ascend-loans-api/)
+- [Ascend API V1 Accounts OneTimePayments API](https://apis.io/collections/ascend/open-ascend-onetimepayments-api/)
+- [Ascend API V1 Accounts Organization Account Users API](https://apis.io/collections/ascend/open-ascend-organization-account-users-api/)
+- [Ascend API V1 Accounts PaymentProposals API](https://apis.io/collections/ascend/open-ascend-paymentproposals-api/)
+- [Ascend API V1 Accounts Payouts API](https://apis.io/collections/ascend/open-ascend-payouts-api/)
+- [Ascend API V1 Accounts PremiumReducingEndorsements (Beta) API](https://apis.io/collections/ascend/open-ascend-premiumreducingendorsements-beta-api/)
+- [Ascend API V1 Accounts Programs API](https://apis.io/collections/ascend/open-ascend-programs-api/)
+- [Ascend API V1 Accounts Refunds API](https://apis.io/collections/ascend/open-ascend-refunds-api/)
+- [Ascend API V1 Accounts Returns API](https://apis.io/collections/ascend/open-ascend-returns-api/)
+- [Ascend API V1 Accounts Users API](https://apis.io/collections/ascend/open-ascend-users-api/)
+- [Ascend API V1 Accounts Wholesalers API](https://apis.io/collections/ascend/open-ascend-wholesalers-api/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Ascend Openapi Overlay](https://apis.io/overlays/ascend/ascend-openapi-overlay/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ascend Authentication](https://apis.io/security/ascend/ascend-authentication/)
+- [Ascend Domain Security](https://apis.io/security/ascend/ascend-domain-security/)
+- [Ascend Vulnerability Disclosure](https://apis.io/security/ascend/ascend-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useascend.com/)
+- [Documentation](https://developers.useascend.com/docs)
+- [Getting started](https://developers.useascend.com/docs/getting-started)
+- [API reference](https://developers.useascend.com/reference)
+- [Sign up](https://dashboard.useascend.com/)
+- [Support](https://support.useascend.com/)
+- [Security](https://useascend.com/legal/security-policy)
+- [Terms of service](https://useascend.com/legal/terms-of-service)
+- [Privacy policy](https://useascend.com/legal/privacy-policy)
+- [Status](https://status.useascend.com/)
+
+## API Evangelist rating
+
+**Kin Score 45.4** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 54.2 |
+| Contract governance | 18.2 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 44.6 |
+| Access clarity | 42.1 |
+
+**Agent readiness 32.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+
+**Regulatory alignment 31.6** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ascend/](https://apis.io/providers/ascend/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ascend: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ascend/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
