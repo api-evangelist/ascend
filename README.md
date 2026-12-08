@@ -120,6 +120,39 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Ascend Agentic Access](https://apis.io/agentic-access/ascend/ascend-agentic-access/)
 
+#### JSON Schema (22)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/ascend/ascend-account/)
+- [Attachment](https://apis.io/schemas/ascend/ascend-attachment/)
+- [Billable](https://apis.io/schemas/ascend/ascend-billable/)
+- [CancelationReturn](https://apis.io/schemas/ascend/ascend-cancelation-return/)
+- [FinanceEstimate](https://apis.io/schemas/ascend/ascend-finance-estimate/)
+- [Installment](https://apis.io/schemas/ascend/ascend-installment/)
+- [InstallmentPlan](https://apis.io/schemas/ascend/ascend-installment-plan/)
+- [Insured](https://apis.io/schemas/ascend/ascend-insured/)
+- [Invoice](https://apis.io/schemas/ascend/ascend-invoice/)
+- [InvoiceItem](https://apis.io/schemas/ascend/ascend-invoice-item/)
+- [Loan](https://apis.io/schemas/ascend/ascend-loan/)
+- [LoanPayoffEstimate](https://apis.io/schemas/ascend/ascend-loan-payoff-estimate/)
+- [OneTimePayment](https://apis.io/schemas/ascend/ascend-one-time-payment/)
+- [PaymentMethod](https://apis.io/schemas/ascend/ascend-payment-method/)
+- [Payout](https://apis.io/schemas/ascend/ascend-payout/)
+- [PremiumReducingEndorsement](https://apis.io/schemas/ascend/ascend-premium-reducing-endorsement/)
+- [Program](https://apis.io/schemas/ascend/ascend-program/)
+- [Refund](https://apis.io/schemas/ascend/ascend-refund/)
+- [Return](https://apis.io/schemas/ascend/ascend-return/)
+- [StateAnsiCodes](https://apis.io/schemas/ascend/ascend-state-ansi-codes/)
+- [User](https://apis.io/schemas/ascend/ascend-user/)
+- [UserWithArchivedStatus](https://apis.io/schemas/ascend/ascend-user-with-archived-status/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ascend Context](https://apis.io/jsonld/ascend/ascend-context/)
+
 #### Collections (23)
 
 Postman and Open Collection request collections.
@@ -154,6 +187,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Ascend Openapi Overlay](https://apis.io/overlays/ascend/ascend-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Ascend API Rules](https://apis.io/rules/ascend/ascend-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -172,6 +211,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://developers.useascend.com/reference)
 - [Sign up](https://dashboard.useascend.com/)
 - [Support](https://support.useascend.com/)
+- [Blog](https://useascend.com/blog)
 - [Security](https://useascend.com/legal/security-policy)
 - [Terms of service](https://useascend.com/legal/terms-of-service)
 - [Privacy policy](https://useascend.com/legal/privacy-policy)
@@ -179,18 +219,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 51.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 54.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 44.6 |
-| Access clarity | 42.1 |
+| Contract quality | 54.4 |
+| Contract governance | 31.8 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 48.9 |
 
-**Agent readiness 32.4** — agent-ready
+**Agent readiness 31.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -203,7 +243,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -215,6 +255,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 31.6** — Insurance
 
